@@ -337,6 +337,10 @@
   display: block;
   width: 100%;
   height: auto;
+  box-sizing: border-box;
+  /* same inset bevel as the message box */
+  border: 2px solid;
+  border-color: #232751ab #bba7c0b1 #bba7c0b1 #232751ab;
 }
 
 .bifff-text {
