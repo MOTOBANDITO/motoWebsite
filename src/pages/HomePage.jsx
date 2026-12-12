@@ -13,7 +13,6 @@ function BifffSection() {
   return (
     <section className="bifff-section" aria-labelledby="bifff-heading">
       <figure className="bifff-polaroid">
-        <span className="bifff-tape" aria-hidden="true" />
         <img
           src={bifffPhoto}
           alt="Ben from MOTO BANDIT in a rehearsal space with headphones and a guitar"
@@ -22,7 +21,7 @@ function BifffSection() {
         />
       </figure>
       <div className="bifff-text">
-        <p className="bifff-kicker">psst... ben makes music alone too</p>
+        <p className="bifff-kicker">ben's solo project</p>
         <h2 id="bifff-heading" className="bifff-name">
           bifff
         </h2>
@@ -34,7 +33,6 @@ function BifffSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bifff-link"
-                style={{ "--brand": link.color }}
                 aria-label={`bifff on ${link.name}`}
                 title={link.name}
                 onClick={() =>

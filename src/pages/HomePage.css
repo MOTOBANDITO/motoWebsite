@@ -320,137 +320,105 @@
 /* --- bifff (Ben's solo music) section --- */
 .bifff-section {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
-  gap: 36px;
-  margin-top: 70px;
+  gap: 28px;
+  margin-top: 80px;
   max-width: 700px;
   width: 100%;
 }
 
 .bifff-polaroid {
-  position: relative;
   margin: 0;
-  padding: 0;
-  box-shadow: 4px 6px 0 #00000080;
-  transform: rotate(-4deg);
-  transition: transform 0.25s ease;
   flex-shrink: 0;
-  width: 260px;
-}
-
-.bifff-polaroid:hover {
-  transform: rotate(2deg) scale(1.04);
-}
-
-.bifff-tape {
-  position: absolute;
-  top: -12px;
-  left: 50%;
-  width: 90px;
-  height: 24px;
-  transform: translateX(-50%) rotate(3deg);
-  background: #48ff9a8c;
-  box-shadow: 0 1px 2px #00000040;
+  width: 240px;
 }
 
 .bifff-photo {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: 30% 50%;
-  filter: saturate(1.15) contrast(1.05);
+  /* blown-out point-and-shoot flash look */
+  filter: grayscale(0.55) contrast(1.35) brightness(1.08);
+  transition: filter 0.3s ease;
+}
+
+.bifff-polaroid:hover .bifff-photo {
+  filter: grayscale(0) contrast(1.2) brightness(1.05);
 }
 
 .bifff-text {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  padding-bottom: 4px;
 }
 
 .bifff-kicker {
   font-family: "Courier New", monospace;
-  font-size: 0.95rem;
-  color: #48ff9a;
-  margin: 0 0 4px;
-  background-color: #00000068;
-  padding: 2px 6px;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: lowercase;
+  color: #ffffffcc;
+  margin: 0 0 6px;
 }
 
 .bifff-name {
   font-family: Helvetica, sans-serif;
-  font-size: 4.5rem;
+  font-size: 3.6rem;
   font-weight: bold;
-  font-style: italic;
-  letter-spacing: -0.04em;
-  line-height: 1;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
   color: #ffffff;
-  margin: 0 0 14px;
-  text-shadow: 3px 3px 0 #e50000, 6px 6px 0 #1b1d37;
-  transform: rotate(-2deg);
+  margin: 0 0 18px;
+  text-shadow: 0 0 12px #e5000099;
 }
 
 .bifff-links {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 18px;
   margin: 0;
   padding: 0;
 }
 
 .bifff-link {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 46px;
-  height: 46px;
-  background-color: #00000068;
-  border: 2px solid;
-  border-color: #232751ab #bba7c0b1 #bba7c0b1 #232751ab;
-  color: var(--brand);
-  transition: transform 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  color: #ffffff;
+  opacity: 0.85;
+  transition: color 0.2s ease, opacity 0.2s ease;
 }
 
-.bifff-links li:nth-child(odd) .bifff-link {
-  transform: rotate(-5deg);
-}
-
-.bifff-links li:nth-child(even) .bifff-link {
-  transform: rotate(4deg);
-}
-
-.bifff-links li .bifff-link:hover,
-.bifff-links li .bifff-link:focus-visible {
-  background-color: #000000b3;
-  transform: rotate(0deg) translateY(-4px) scale(1.12);
+.bifff-link:hover,
+.bifff-link:focus-visible {
+  color: #e50000;
+  opacity: 1;
   outline: none;
 }
 
 .bifff-link svg {
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   fill: currentColor;
 }
 
 @media (max-width: 768px) {
   .bifff-section {
     flex-direction: column;
-    gap: 28px;
-    margin-top: 50px;
+    align-items: center;
+    gap: 22px;
+    margin-top: 60px;
   }
 
   .bifff-polaroid {
-    width: 200px;
+    width: 220px;
   }
 
   .bifff-text {
     align-items: center;
-  }
-
-  .bifff-name {
-    font-size: 3.5rem;
   }
 
   .bifff-links {
