@@ -20,7 +20,6 @@ function BifffSection() {
           className="bifff-photo"
           loading="lazy"
         />
-        <figcaption className="bifff-caption">ben in his natural habitat</figcaption>
       </figure>
       <div className="bifff-text">
         <p className="bifff-kicker">psst... ben makes music alone too</p>

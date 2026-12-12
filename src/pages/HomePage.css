@@ -331,8 +331,7 @@
 .bifff-polaroid {
   position: relative;
   margin: 0;
-  padding: 10px 10px 0;
-  background: #f4efe6;
+  padding: 0;
   box-shadow: 4px 6px 0 #00000080;
   transform: rotate(-4deg);
   transition: transform 0.25s ease;
@@ -362,14 +361,6 @@
   object-fit: cover;
   object-position: 30% 50%;
   filter: saturate(1.15) contrast(1.05);
-}
-
-.bifff-caption {
-  font-family: "Courier New", monospace;
-  font-size: 0.85rem;
-  color: #1b1d37;
-  text-align: center;
-  padding: 10px 4px 12px;
 }
 
 .bifff-text {
