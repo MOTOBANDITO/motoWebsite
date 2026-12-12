@@ -320,7 +320,7 @@
 /* --- bifff (Ben's solo music) section --- */
 .bifff-section {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   gap: 28px;
   margin-top: 80px;
@@ -331,22 +331,14 @@
 .bifff-polaroid {
   margin: 0;
   flex-shrink: 0;
-  width: 240px;
+  width: 380px;
+  max-width: 100%;
 }
 
 .bifff-photo {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: 30% 50%;
-  /* blown-out point-and-shoot flash look */
-  filter: grayscale(0.55) contrast(1.35) brightness(1.08);
-  transition: filter 0.3s ease;
-}
-
-.bifff-polaroid:hover .bifff-photo {
-  filter: grayscale(0) contrast(1.2) brightness(1.05);
+  height: auto;
 }
 
 .bifff-text {
@@ -414,7 +406,7 @@
   }
 
   .bifff-polaroid {
-    width: 220px;
+    width: 90vw;
   }
 
   .bifff-text {
