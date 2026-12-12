@@ -22,7 +22,7 @@ function BifffSection() {
         />
       </figure>
       <div className="bifff-text">
-        <p className="bifff-kicker">support ben's solo music too!</p>
+        <p className="bifff-kicker">ben's solo music</p>
         <h2 id="bifff-heading" className="bifff-name">
           <img src={bifffWordmark} alt="bifff" width="900" height="333" />
         </h2>
