@@ -317,103 +317,121 @@
   }
 }
 
-/* --- Daylight Doom video promo (homepage) --- */
-.daylight-promo-overlay {
-  position: fixed;
-  inset: 0;
-  background-color: rgba(0, 0, 0, 0.82);
+/* --- bifff (Ben's solo music) section --- */
+.bifff-section {
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 2100;
-  padding: 20px;
-  box-sizing: border-box;
-  animation: fadeIn 0.3s ease-in;
-}
-
-.daylight-promo-panel {
-  position: relative;
-  background-color: #1b1d37;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  max-width: 520px;
+  margin-top: 80px;
   width: 100%;
-  padding: 36px 28px 32px;
-  text-align: center;
-  animation: slideUp 0.4s ease-out;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
 }
 
-.daylight-promo-close {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: none;
-  border: none;
-  color: #ffffff;
-  font-size: 2rem;
-  line-height: 1;
-  cursor: pointer;
-  padding: 4px;
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: color 0.2s ease;
+.bifff-polaroid {
+  margin: 0;
+  flex-shrink: 0;
+  width: 380px;
+  max-width: 100%;
 }
 
-.daylight-promo-close:hover {
-  color: #e50000;
-}
-
-.daylight-promo-thumb {
+.bifff-photo {
   display: block;
   width: 100%;
-  max-height: 52vh;
-  object-fit: cover;
-  border-radius: 4px;
-  margin: 0 auto 20px;
+  height: auto;
+  box-sizing: border-box;
+  /* same inset bevel as the message box */
+  border: 2px solid;
+  border-color: #232751ab #bba7c0b1 #bba7c0b1 #232751ab;
 }
 
-.daylight-promo-heading {
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 1.35rem;
-  font-weight: bold;
-  color: #ffffff;
-  margin: 0 0 22px;
-  line-height: 1.3;
-  letter-spacing: 0.02em;
+.bifff-text {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  margin-left: -130px;
 }
 
-.daylight-promo-watch {
-  display: inline-block;
+.bifff-kicker {
   font-family: Helvetica, sans-serif;
-  font-size: 1rem;
-  font-weight: bold;
-  background-color: #e50000;
+  font-size: 1.1rem;
   color: #ffffff;
-  text-decoration: none;
-  padding: 14px 32px;
-  transition: background-color 0.3s ease;
+  margin: 0 0 12px;
 }
 
-.daylight-promo-watch:hover {
-  background-color: #c00000;
+.bifff-meta {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.bifff-name {
+  margin: 0;
+  line-height: 0;
+  flex-shrink: 0;
+}
+
+.bifff-name img {
+  display: block;
+  width: 260px;
+  height: auto;
+}
+
+.bifff-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.bifff-link {
+  display: flex;
   color: #ffffff;
+  opacity: 0.85;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.bifff-link:hover,
+.bifff-link:focus-visible {
+  color: #e50000;
+  opacity: 1;
+  outline: none;
+}
+
+.bifff-link svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
 }
 
 @media (max-width: 768px) {
-  .daylight-promo-panel {
-    padding: 32px 18px 26px;
+  .bifff-section {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
   }
 
-  .daylight-promo-heading {
-    font-size: 1.1rem;
+  .bifff-polaroid {
+    width: 90vw;
   }
 
-  .daylight-promo-watch {
-    width: 100%;
-    box-sizing: border-box;
+  .bifff-text {
+    flex-direction: column;
+    gap: 6px;
+    margin-left: 0;
+    margin-top: -70px;
+  }
+
+  .bifff-meta {
+    align-items: center;
+  }
+
+  .bifff-links {
+    justify-content: center;
   }
 }
 
