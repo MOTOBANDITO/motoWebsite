@@ -22,34 +22,36 @@ function BifffSection() {
         />
       </figure>
       <div className="bifff-text">
-        <p className="bifff-kicker">ben's solo music</p>
         <h2 id="bifff-heading" className="bifff-name">
           <img src={bifffWordmark} alt="bifff" width="900" height="333" />
         </h2>
-        <ul className="bifff-links">
-          {BIFFF_LINKS.map((link) => (
-            <li key={link.id}>
-              <a
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bifff-link"
-                aria-label={`bifff on ${link.name}`}
-                title={link.name}
-                onClick={() =>
-                  ga4Event("bifff_link_click", {
-                    platform: link.id,
-                    link_url: link.url,
-                  })
-                }
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d={link.path} />
-                </svg>
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div className="bifff-meta">
+          <p className="bifff-kicker">ben's solo music</p>
+          <ul className="bifff-links">
+            {BIFFF_LINKS.map((link) => (
+              <li key={link.id}>
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bifff-link"
+                  aria-label={`bifff on ${link.name}`}
+                  title={link.name}
+                  onClick={() =>
+                    ga4Event("bifff_link_click", {
+                      platform: link.id,
+                      link_url: link.url,
+                    })
+                  }
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d={link.path} />
+                  </svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
