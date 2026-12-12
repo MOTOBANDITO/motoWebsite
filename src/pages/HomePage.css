@@ -358,14 +358,14 @@
 }
 
 .bifff-name {
-  font-family: Helvetica, sans-serif;
-  font-size: 3.6rem;
-  font-weight: bold;
-  letter-spacing: -0.05em;
-  line-height: 0.9;
-  color: #ffffff;
-  margin: 0 0 18px;
-  text-shadow: 0 0 12px #e5000099;
+  margin: 0 0 14px;
+  line-height: 0;
+}
+
+.bifff-name img {
+  display: block;
+  width: 225px;
+  height: auto;
 }
 
 .bifff-links {

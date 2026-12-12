@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import motoLogo from "../assets/motologoRedBlur.webp";
 import brandtImage from "../assets/brandt.png"; // <-- 1. Import the new image
 import bifffPhoto from "../assets/bifff.jpg";
+import bifffFireText from "../assets/bifff-fire.gif";
 import { BIFFF_LINKS } from "../data/bifffLinks.js";
 import "./HomePage.css";
 import { ga4Event } from "../analytics.js";
@@ -23,7 +24,7 @@ function BifffSection() {
       <div className="bifff-text">
         <p className="bifff-kicker">ben's solo project</p>
         <h2 id="bifff-heading" className="bifff-name">
-          bifff
+          <img src={bifffFireText} alt="bifff" width="225" height="89" />
         </h2>
         <ul className="bifff-links">
           {BIFFF_LINKS.map((link) => (
